@@ -1,0 +1,77 @@
+{
+  "schema_version": 2,
+  "repository": "AGL Apps Public",
+  "min_bettermeb_version": "3.2.0",
+  "release_asset_mirror": "https://release-assets.githubusercontent.com",
+  "plugins": [
+    {
+      "id": "auto-day-night",
+      "name": "日夜自动模式",
+      "category": "界面增强",
+      "version": "0.2.6",
+      "icon": "theme",
+      "description": "自动切换日夜主题，过渡更柔和。",
+      "details": "可选日间、夜间或自动。默认0.5秒渐变，自动切换后保持3分钟，手动切换立即生效。支持2995、3001（实验），安装后需启动。",
+      "supported_system_versions": [
+        "2995",
+        "3001"
+      ],
+      "download_url": "https://api.github.com/repos/vw-id-headunit-lab/AGL-Apps-Public/releases/assets/836491561",
+      "sha256": "e32e980b68ee3e1601691b49eb2181e7584c0faaa2d1db1321f580de78a9dd84",
+      "size_bytes": 4026123,
+      "author": {
+        "name": "来日方长"
+      },
+      "sponsor": {
+        "qr_code_url": "https://static.liankenet.com/tmp/laiqu.jpg"
+      }
+    },
+    {
+      "id": "smartlight-agl",
+      "name": "SmartLight",
+      "category": "导航联动",
+      "version": "0.5.5",
+      "icon": "theme",
+      "description": "导航转弯时，ID.Light 灯带同步提醒。",
+      "details": "需开启ID.Light导航提示，且仪表盘显示转向箭头。按车速提前提醒，无车速时用150米。支持2995、3001，安装后需启动。",
+      "supported_system_versions": [
+        "2995",
+        "3001"
+      ],
+      "download_url": "https://api.github.com/repos/vw-id-headunit-lab/AGL-Apps-Public/releases/assets/836491789",
+      "sha256": "c77ec4eb162d10bdef666138ba0d112bbd6d7f0434906113189b4745c2c2cf0e",
+      "size_bytes": 2853418,
+      "author": {
+        "name": "白月秋见心",
+        "url": "https://github.com/NullYing"
+      },
+      "sponsor": {
+        "developer": "白月秋见心",
+        "qr_code_url": "https://static.liankenet.com/tmp/NULL.JPG",
+        "url": "https://ifdian.net/a/NULLYing"
+      }
+    },
+    {
+      "id": "nsport-studio",
+      "name": "N-SPORT电子声浪",
+      "category": "声音效果",
+      "version": "1.0.6",
+      "icon": "trip",
+      "description": "五种发动机音色与原生界面。",
+      "details": "作者兔。2961、2995及3001原生组件独立编译，3001为实验适配。需BetterMEB 3.1.23。默认关闭自启，实车音频待验证。",
+      "supported_system_versions": [
+        "2961",
+        "2995",
+        "3001"
+      ],
+      "download_url": "https://api.github.com/repos/vw-id-headunit-lab/AGL-Apps-Public/releases/assets/834954024",
+      "sha256": "6e1cbfe263412af674077edf2cb96d11e35b2aaddb8ef365a60e056008faf7bd",
+      "size_bytes": 6753965,
+      "author": {
+        "name": "兔"
+      }
+    }
+  ],
+  "catalog_version": 3,
+  "updated_at": "2026-12-05T11:56:39Z"
+}
